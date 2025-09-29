@@ -1,0 +1,11 @@
+[
+    {
+        "name": "New Local Repository",
+        "description": "This is a new local repository created for testing purposes.",
+        "path": "/path/to/new/local/repo",
+        "created_at": "2023-10-01T12:00:00Z",
+        "updated_at": "2023-10-01T12:00:00Z",
+        "owner": "user123",
+        "visibility": "private"
+    }
+]
